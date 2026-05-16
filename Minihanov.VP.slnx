@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Minihanov.VP.Core/Minihanov.VP.Core.csproj" Id="fdc977e6-bd5f-4664-adbb-6f2e2ea51413" />
+  <Project Path="Minihanov.VP/Minihanov.VP.csproj" Id="36a5ddfe-3678-4aae-8022-b415f4f21d3b" />
+</Solution>
